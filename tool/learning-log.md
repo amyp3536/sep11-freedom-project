@@ -85,7 +85,87 @@ I went to phaser, read and stared tinkering with given code and changed things t
 </body>
 </html>
 ```
+### 11/19/26
+Through Phaser, I clicked the examples for animation and looked over the code and tickered with it to have a deeper understanding in how it works. 
 
+```js
+const animConfig = {
+            key: 'walk',
+            frames: 'walker',
+            frameRate: 60,
+            repeat: -1
+        };
+```
+
+### 11/28/26
+Skimming through the Phaser website, I discovered a code example of Camera and its positions. The code below shows me tinckering with the chnage in viewpoints.
+
+```js
+create () 
+    {
+        this.cameras.main.setBounds(0, 0, 1024, 2048);
+    
+        this.add.image(0, 0, 'map').setOrigin(0);
+    
+        this.cameras.main.setZoom(4);
+        this.cameras.main.centerOn(0, 0);
+    
+        console.log(this.cameras.main.getScroll(767, 1096));
+        
+        this.text = this.add.text(304, 230).setText('Click to move').setScrollFactor(0);
+        this.text.setShadow(1, 1, '#000000', 2);
+    
+        let pos = 0;
+    
+        this.input.on('pointerdown', function () {
+    
+            const cam = this.cameras.main;
+    
+            if (pos === 0)
+            {
+                cam.pan(767, 1096, 2000, 'Power2');
+                pos++;
+            }
+            else if (pos === 1)
+            {
+                cam.pan(703, 1621, 2000, 'Elastic');
+                pos++;
+            }
+            else if (pos === 2)
+            {
+                cam.pan(256, 623, 2000, 'Sine.easeInOut');
+                pos++;
+            }
+            else if (pos === 3)
+            {
+                cam.pan(166, 304, 2000);
+                pos++;
+            }
+            else if (pos === 4)
+            {
+                cam.pan(624, 158, 2000);
+                pos++;
+            }
+            else if (pos === 5)
+            {
+                cam.pan(680, 330, 2000);
+                pos++;
+            }
+            else if (pos === 6)
+            {
+                cam.pan(748, 488, 2000);
+                pos++;
+            }
+            else if (pos === 7)
+            {
+                cam.pan(1003, 1719, 2000);
+                pos = 0;
+            }
+    
+        }, this);
+    }
+
+```
 
 <!-- 
 * Links you used today (websites, videos, etc)
