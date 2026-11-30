@@ -98,7 +98,7 @@ const animConfig = {
 ```
 
 ### 11/28/26
-Skimming through the Phaser website, I discovered a code example of Camera and its positions. The code below shows me tinckering with the chnage in viewpoints.
+Skimming through the Phaser website, I discovered a code example of Camera and its positions. The code below shows me tinkering with the change in viewpoints. The use of conditionals helps me have a better understanding on how this works, allowing me to see the changes and code material.
 
 ```js
 create () 
