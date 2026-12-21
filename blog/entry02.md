@@ -7,17 +7,19 @@ For my freedom project, I wanted to continue to build on the code I used in my p
 
 ```js
     const particles = this.add.particles(0, 0, 'red', {
-                speed: 100,
+                speed: 200,
                 scale: { start: 1, end: 0 },
                 blendMode: 'ADD'
             });
 
-            const logo = this.physics.add.image(400, 100, 'logo');
+            const logo = 
+    logo.setScale(0.5);
+    this.physics.add.image(400, 100, 'logo');
 
-            logo.setVelocity(100, 200);
+            logo.setVelocity(200, 100);
             logo.setBounce(1, 1);
 ```
-By changing these values, I saw the difference.
+By changing these values, I started understanding how different functions can control the appearance and movement.
 
 ### EDP
 I started by exploring Phaser and looking at examples to understand how games are made.I experimented with the code, changing the different values and tests the affects. 
