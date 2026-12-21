@@ -22,12 +22,11 @@ For my freedom project, I wanted to continue to build on the code I used in my p
 By changing these values, I started understanding how different functions can control the appearance and movement.
 
 ### EDP
-My engineering design process is to continue experimenting with my game code
-### Skills
-I practiced my coding skill by tinkering with the given code, it helped me with problem solving by testing different values and seeing how they affect the game.
-[Next](entry02.md)
+My engineering design process is to continue experimenting with my code and testing different changes and observe how the changes affect the game, which helps me understand and improve.
 
-[Home](../README.md)
+### Skills
+I continue practicing my coding skills
+and becoming familiar with Phaser. I also gained the skill of problem solving by changing values and seeing how the inputs affect the code.
 
 [Previous](entry01.md) | [Next](entry03.md)
 
